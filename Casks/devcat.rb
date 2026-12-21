@@ -2,9 +2,9 @@
 cask "devcat" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.37.0"
-  sha256 arm:   "280ffe976664c7866c45410430bb8afb80aeb67b5dcfd16009853ac2fba02d24",
-         intel: "5f1f4ac96babb715e0540620419d5cf59999cc938ad6eab25c77a38a106a02a2"
+  version "0.39.0"
+  sha256 arm:   "ba596f3074e2ac4720de9b4bf5d9f883ea4ada9f773f51001dffedbb0924e8ca",
+         intel: "ac4dbddde4163a98dcc5dc0c1b2f747360a18a36544d1ce008e7151020ac80f0"
 
   url "https://github.com/devcathq/DevCat/releases/download/v#{version}/DevCat_#{version}_#{arch}.dmg"
   name "DevCat"
