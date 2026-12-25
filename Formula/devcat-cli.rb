@@ -2,27 +2,27 @@
 class DevcatCli < Formula
   desc "DevCat without a window: share this computer with DevCat Mobile and browsers"
   homepage "https://github.com/devcathq/DevCat"
-  version "0.43.0"
+  version "0.43.1"
 
   on_macos do
     on_arm do
       url "https://github.com/devcathq/DevCat/releases/download/v#{version}/devcat-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "e0c0f17ecc5c3d23933176a5991537480f86620e1d3da189e0884f84b60e1ab0"
+      sha256 "80f59eb38776e8992807ea7ecedfc4f9e932c3e60c7d43ae73b54f79947bd31e"
     end
     on_intel do
       url "https://github.com/devcathq/DevCat/releases/download/v#{version}/devcat-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "7fdfd6c787b11861f3b9bdb7e309071da16df41b43a0400fd51c3a1e87871ae3"
+      sha256 "dacdb08d3779faa63a9152c11e33f92aab3f9a344251b5cb05a018e38717db57"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/devcathq/DevCat/releases/download/v#{version}/devcat-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8dd8e8e9ae243e8e7f6ebc08f400617a922e73c6d0d7b2a1a63429c7de86c85f"
+      sha256 "05c3835117c8d87eaed58d8f8ea8c6cb9100378b6b292c220317723b0c558b88"
     end
     on_intel do
       url "https://github.com/devcathq/DevCat/releases/download/v#{version}/devcat-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "64e141788616c5ca852e6a0c9e384a1c1bb51ae91067070732e23b92fff0446a"
+      sha256 "8fb334b364a7049d9c9a0caa29ba5cfb23e19bcf2e189bdb501c63d36a94bbe6"
     end
   end
 
